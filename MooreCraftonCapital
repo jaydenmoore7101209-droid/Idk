@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Legal Disclaimer | Moore Crafton Capital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section>
+  <h1>Legal Disclaimer</h1>
+
+  <p>
+    Moore Crafton Capital provides financial education, general guidance,
+    and administrative assistance. We do not provide legal, tax, or
+    investment advice unless explicitly stated in writing.
+  </p>
+
+  <p>
+    Any financial decisions made by clients are their sole responsibility.
+    Past results do not guarantee future outcomes.
+  </p>
+
+  <p>
+    Clients are encouraged to consult licensed professionals before making
+    major financial decisions.
+  </p>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Client Onboarding | Moore Crafton Capital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section>
+  <h1>Client Onboarding</h1>
+  <p>Please complete this form to begin. Do NOT submit sensitive information.</p>
+
+  <form action="https://formspree.io/f/YOUR_ID" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+
+    <select name="service" required>
+      <option value="">Select a Service</option>
+      <option>Credit Repair</option>
+      <option>Budgeting & Planning</option>
+      <option>Tax Guidance</option>
+    </select>
+
+    <textarea name="goals" placeholder="Briefly describe your financial goals"></textarea>
+
+    <label>
+      <input type="checkbox" required>
+      I agree to the Terms, Disclaimer, and understand no sensitive data should be submitted.
+    </label>
+
+    <button type="submit">Begin Securely</button>
+  </form>
+</section>
+
+</body>
+</html>
+/* Fintech polish */
+section h1, section h2 {
+  letter-spacing: 1px;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+}
+
+button {
+  background: linear-gradient(135deg, #ffffff, #dbe6ff);
+  color: #0a2c5c;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+<footer>
+  <p>© 2026 Moore Crafton Capital</p>
+  <a href="terms.html">Terms</a> |
+  <a href="disclaimer.html">Disclaimer</a> |
+  <a href="security.html">Security</a>
+</footer>
